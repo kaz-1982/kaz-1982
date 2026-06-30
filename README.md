@@ -17,6 +17,16 @@
 
 ## 🛠️ いま作っているもの
 
+### [DietSupport](https://github.com/kaz-1982/dietsupport) — 問題解決→設計→実装の一気通貫パイプライン
+**「人とAIで要件・設計をつくり、AIが実装し、人が検証する」プロセスを、一つの題材で最初から最後まで通した実例**です。
+3つのリポジトリを submodule で集約し、各工程の成果物を辿れるようにしています。
+
+- **[problem-solving](https://github.com/kaz-1982/dietsupport-problem-solving)** — 問題→原因（Why）→対応策（How）を整理する問題解決ハーネスと、その適用例
+- **[design-docs](https://github.com/kaz-1982/dietsupport-design-docs)** — 要件→設計→テスト仕様を生成する開発ドキュメントハーネスと、その適用例
+- **[app](https://github.com/kaz-1982/dietsupport-app)** — 食事・運動・体重を記録するダイエット支援PWA（React + TS + Vite / FastAPI）
+
+→ 上記ハーネスが生む成果物を、課題整理から動くアプリまで一続きで公開した、現時点での代表作です。
+
 ### [harness-lab](https://github.com/kaz-1982/harness-lab)
 特定の知的作業を、Claude Code に **「毎回同じ品質で」** 実行させるための仕組み（ハーネス）集。
 運用ルール・手順書・雛形をひとまとめにし、対話しながら成果物を生成します。
@@ -36,7 +46,7 @@ Gradio + Claude Agent SDK で構築した、ローカル完結の内省サポー
 
 ## 📌 これから
 
-- 上記のハーネスで生成した成果物の実例を公開予定
+- DietSupport を起点に、ハーネスで生成した成果物の実例をさらに増やしていきます
 - 検証工程（テスト / CI）を整備し、「AIの出力をどう品質担保しているか」を可視化していきます
 
 <!--
